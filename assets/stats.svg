@@ -23,7 +23,7 @@
   <path d="M439,31 c-3,4 -5,6 -5,9 a5,5 0 0 0 10,0 c0,-3 -2,-5 -5,-9 Z" fill="#fde047"/>
   <g class="up" style="animation-delay:.3s"><text x="439" y="92" font-size="38" font-weight="900" fill="#ffffff">0</text>
     <text x="439" y="156" font-size="15" font-weight="700" fill="#fb923c">Current Streak</text>
-    <text x="439" y="178" font-size="12" fill="#9fb3c8">Dec 5 - Dec 5</text></g>
+    <text x="439" y="178" font-size="12" fill="#9fb3c8">Dec 6 - Dec 6</text></g>
   <g class="up" style="animation-delay:.6s"><text x="732" y="92" font-size="40" font-weight="900" fill="#ffffff">601</text>
     <text x="732" y="126" font-size="15" font-weight="700" fill="#fbbf24">Longest Streak</text>
     <text x="732" y="150" font-size="12" fill="#9fb3c8">Apr 10, 2025 - Dec 1</text></g>
